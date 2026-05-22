@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://homecare.cppsw.com/sitemap.xml
