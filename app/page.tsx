@@ -46,6 +46,9 @@ const jsonLd = {
 export default function HomePage() {
   return (
     <>
+      <a className="skip-link" href="#main-content">
+        Bỏ qua đến nội dung chính
+      </a>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -72,7 +75,7 @@ export default function HomePage() {
         </CtaButton>
       </header>
 
-      <main>
+      <main id="main-content">
         <section className="hero">
           <div className="container hero__grid">
             <div className="hero__content">
